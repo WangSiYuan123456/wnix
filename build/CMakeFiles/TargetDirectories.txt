@@ -1,6 +1,0 @@
-/home/wsy/onix/build/CMakeFiles/rebuild_cache.dir
-/home/wsy/onix/build/CMakeFiles/edit_cache.dir
-/home/wsy/onix/build/CMakeFiles/build_os.dir
-/home/wsy/onix/build/CMakeFiles/write_image.dir
-/home/wsy/onix/build/CMakeFiles/create_disk_image.dir
-/home/wsy/onix/build/CMakeFiles/assemble.dir
